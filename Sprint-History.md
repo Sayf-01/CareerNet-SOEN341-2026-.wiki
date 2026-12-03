@@ -7,4 +7,4 @@
 | 3 | Recruiter features, notifications, analytics, first AI feature | [Documentation/Sprint 3](https://github.com/Sayf-01/CareerNet-SOEN341-2026-/tree/main/Documentation/Sprint%203) |
 | 4 | AI features finished and validated, tests, CI and static analysis, job alerts, final documents | [Documentation/Sprint 4](https://github.com/Sayf-01/CareerNet-SOEN341-2026-/tree/main/Documentation/Sprint%204) |
 
-Milestones on GitHub: Sprint 3 and Sprint 4 (https://github.com/Sayf-01/CareerNet-SOEN341-2026-/milestones?state=all).
+Milestones for all sprints are on GitHub: (https://github.com/Sayf-01/CareerNet-SOEN341-2026-/milestones?state=all).
